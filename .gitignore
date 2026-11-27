@@ -1,0 +1,15 @@
+# build / run output
+/output/
+out/
+*.tmp
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors and os cruft
+.DS_Store
+.idea/
+.vscode/
